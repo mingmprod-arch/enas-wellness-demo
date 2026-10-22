@@ -1,0 +1,44 @@
+# éNAS Wellness
+
+> Hong Kong nutrition and wellbeing support. This preview is not a clinical service.
+
+## Key pages
+- [香港營養諮詢・睡眠、腸胃及皮膚健康](https://mingmprod-arch.github.io/enas-wellness-demo/): éNAS Wellness 提供香港尖東及線上營養諮詢，關注睡眠、腸胃與皮膚健康。探索專業團隊、心理健康自我檢視、營養專欄及常見問題，從日常習慣找回生活平衡。
+- [營養諮詢服務｜睡眠、腸胃與皮膚](https://mingmprod-arch.github.io/enas-wellness-demo/services/): 探索 éNAS 睡眠、腸胃及皮膚營養支援服務，了解首次諮詢、個人化建議、跟進流程及收費查詢。香港尖東中心與線上諮詢。
+- [睡眠與日常節奏](https://mingmprod-arch.github.io/enas-wellness-demo/services/sleep/): 從飲食、咖啡因到作息，一起看清影響休息的日常習慣，制定適合你生活的營養管理方向。
+- [腸胃與消化健康](https://mingmprod-arch.github.io/enas-wellness-demo/services/gut/): 經常腹脹、排便不規律，或對食物愈來愈沒有把握？從有系統的飲食記錄開始，找回較自在的用餐節奏。
+- [皮膚與均衡營養](https://mingmprod-arch.github.io/enas-wellness-demo/services/skin/): 皮膚反覆痕癢，未必是你吃錯了甚麼。以均衡飲食及個人需要為起點，減少盲目戒口的負擔。
+- [營養師專欄・網誌及最新分享](https://mingmprod-arch.github.io/enas-wellness-demo/journal/): 閱讀 éNAS 營養健康專欄，了解睡眠習慣、腸胃飲食與皮膚營養。文章附資料來源，連結相關服務、媒體訪問及健康講座。
+- [想睡得安穩，先看看咖啡因與晚間節奏](https://mingmprod-arch.github.io/enas-wellness-demo/journal/sleep-caffeine-evening-routine/): 明明已經很累，到了晚上卻仍然精神？先別急着找助眠食物。把飲品、晚餐和作息放在一起看，往往更容易找到可以着手的小改變。
+- [經常肚脹？戒口之前，先做好飲食紀錄](https://mingmprod-arch.github.io/enas-wellness-demo/journal/gut-diary-before-restriction/): 吃完不舒服，很容易開始把食物一樣一樣刪掉。可是，食物選擇愈少，未必愈接近答案。有系統地記錄，能讓下一次諮詢更有方向。
+- [濕疹與飲食：比起盲目戒口，更需要清楚評估](https://mingmprod-arch.github.io/enas-wellness-demo/journal/eczema-balanced-diet/): 皮膚反覆發作，難免想知道是否吃錯了甚麼。先把濕疹、食物過敏和營養需要分清楚，能減少不必要的限制，也讓求助更有方向。
+- [心理健康自我檢視｜睡眠、心情與壓力](https://mingmprod-arch.github.io/enas-wellness-demo/self-check/): 用6條原創問題整理近兩星期的睡眠、心情與壓力。免費心理健康自我檢視，不儲存答案，非臨床量表，不能作診斷或疾病嚴重程度評估。
+- [關於 éNAS｜專業營養團隊與中心理念](https://mingmprod-arch.github.io/enas-wellness-demo/about/): 認識 éNAS Wellness 香港尖東營養中心、中心理念，以及 Joann Lau、Shirley Li、Gisele Lai 的專業背景。個人化營養管理，關顧身心與生活。
+- [媒體訪問與營養健康影片](https://mingmprod-arch.github.io/enas-wellness-demo/media/): 收看 éNAS 原站公開分享的媒體訪問及營養影片，包括腸道與睡眠、日常營養及食物敏感的健康對話。
+- [健康講座與企業社區營養分享](https://mingmprod-arch.github.io/enas-wellness-demo/talks/): 了解 éNAS 睡眠、腸胃及皮膚營養健康講座主題，查看過往活動，並查詢企業、學校及社區合作安排。
+- [營養諮詢常見問題 FAQ｜預約與服務](https://mingmprod-arch.github.io/enas-wellness-demo/faq/): 查看 éNAS 常見問題，包括首次營養諮詢準備、睡眠與飲食、腸胃及皮膚營養，以及心理健康自我檢視用途與限制。
+- [聯絡與預約｜香港尖東營養中心](https://mingmprod-arch.github.io/enas-wellness-demo/contact/): WhatsApp 或致電 +852 6768 5519 預約 éNAS 營養諮詢。中心位於尖東麼地道63號好時中心12樓08室，提供中心及線上安排。
+- [私隱政策](https://mingmprod-arch.github.io/enas-wellness-demo/privacy/): 了解 éNAS 設計預覽的私隱安排，包括自我檢視答案、第三方影片及資料查詢方式。答案不會儲存或傳送至中心。
+- [使用條款](https://mingmprod-arch.github.io/enas-wellness-demo/terms/): 查閱 éNAS 設計預覽的使用條款、健康教育內容範圍、自我檢視限制、外部連結及服務預約安排。
+- [網站地圖](https://mingmprod-arch.github.io/enas-wellness-demo/sitemap/): 探索 éNAS 所有服務、網誌、自我檢視及聯絡頁面。
+- [Personalised nutrition & wellbeing in Hong Kong](https://mingmprod-arch.github.io/enas-wellness-demo/en/): Thoughtful nutrition support in Hong Kong for sleep, gut and skin health. Meet the éNAS team, explore the journal and reflect on your wellbeing.
+- [Nutrition services for sleep, gut & skin](https://mingmprod-arch.github.io/enas-wellness-demo/en/services/): Explore éNAS nutrition services, the consultation process and fee enquiries. Personalised support in Tsim Sha Tsui East and online.
+- [Sleep & Everyday Rhythm](https://mingmprod-arch.github.io/enas-wellness-demo/en/services/sleep/): Look at the everyday habits that may affect your rest—from food and caffeine to your daily routine—and explore nutrition changes that fit your life.
+- [Gut & Digestive Wellbeing](https://mingmprod-arch.github.io/enas-wellness-demo/en/services/gut/): Frequent bloating, irregular bowel habits or growing uncertainty about food? Start with a clear food record and explore a more comfortable eating routine.
+- [Skin & Balanced Nutrition](https://mingmprod-arch.github.io/enas-wellness-demo/en/services/skin/): Recurring itchy skin does not necessarily mean you ate the wrong thing. Begin with balanced nutrition and your individual needs, and reduce the burden of unnecessary food restrictions.
+- [Nutrition journal & latest stories](https://mingmprod-arch.github.io/enas-wellness-demo/en/journal/): Explore the éNAS nutrition journal, with practical reading on sleep, gut health and skin nutrition, plus media interviews and health talks.
+- [A calmer night starts with caffeine and your evening routine](https://mingmprod-arch.github.io/enas-wellness-demo/en/journal/sleep-caffeine-evening-routine/): Feeling exhausted yet wide awake at bedtime? Before looking for a sleep-promoting food, consider your drinks, dinner and daily routine together. This can help identify a manageable starting point.
+- [Frequently bloated? Keep a food record before cutting foods out](https://mingmprod-arch.github.io/enas-wellness-demo/en/journal/gut-diary-before-restriction/): Discomfort after eating can make it tempting to remove one food after another. A shorter food list does not necessarily bring you closer to an answer. A structured record can make your next consultation more useful.
+- [Eczema and food: start with assessment before restriction](https://mingmprod-arch.github.io/enas-wellness-demo/en/journal/eczema-balanced-diet/): When skin keeps flaring, it is understandable to wonder whether food is involved. Understanding eczema, food allergy and nutritional needs can reduce unnecessary restrictions and help you seek the right support.
+- [Wellbeing self-check for mood, stress & sleep](https://mingmprod-arch.github.io/enas-wellness-demo/en/self-check/): Reflect on your mood, stress and sleep with six original questions. Answers are not stored. This is a non-validated reflection, not a clinical assessment.
+- [About éNAS & our nutrition team](https://mingmprod-arch.github.io/enas-wellness-demo/en/about/): Meet éNAS Wellness and the team: Joann Lau, Shirley Li and Gisele Lai. Personalised nutrition management in Tsim Sha Tsui East, Hong Kong.
+- [Media interviews & nutrition videos](https://mingmprod-arch.github.io/enas-wellness-demo/en/media/): Watch éNAS interviews and videos about gut health, sleep, nutrition and food reactions, shared on the original website.
+- [Health talks & community nutrition](https://mingmprod-arch.github.io/enas-wellness-demo/en/talks/): Explore éNAS nutrition talks for workplaces, schools and communities, with past events and collaboration enquiries.
+- [Nutrition consultation FAQs & booking questions](https://mingmprod-arch.github.io/enas-wellness-demo/en/faq/): Answers to common questions about éNAS consultations, sleep, gut and skin nutrition, and the scope of our wellbeing reflection.
+- [Contact & book｜Tsim Sha Tsui East](https://mingmprod-arch.github.io/enas-wellness-demo/en/contact/): Contact éNAS Wellness on +852 6768 5519. Visit Unit 1208, Houston Centre, 63 Mody Road, Tsim Sha Tsui East, by appointment.
+- [Privacy policy](https://mingmprod-arch.github.io/enas-wellness-demo/en/privacy/): How the éNAS design preview handles wellbeing answers, third-party videos and privacy requests. Self-check answers are not stored or submitted.
+- [Terms of use](https://mingmprod-arch.github.io/enas-wellness-demo/en/terms/): Terms for the éNAS design preview, covering educational content, self-check limits, external links and service booking arrangements.
+- [Sitemap](https://mingmprod-arch.github.io/enas-wellness-demo/en/sitemap/): Explore all éNAS services, stories, the wellbeing self-check and contact information.
+
+## Scope
+Educational nutrition content, not medical diagnosis or treatment. Original self-check is not clinically validated and cannot diagnose conditions. New articles are editorial drafts, not named clinical reviews. Contact: info@enaswellness.com / +852 6768 5519.
