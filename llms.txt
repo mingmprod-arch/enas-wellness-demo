@@ -1,170 +1,43 @@
 # éNAS Wellness
 
-> Hong Kong nutrition and wellbeing support. This preview is not a clinical service.
+> Hong Kong nutrition consultations and wellbeing information.
 
-## Key pages
-- [香港營養諮詢・睡眠、腸胃及皮膚健康](https://mingmprod-arch.github.io/enas-wellness-demo/): éNAS Wellness 提供香港尖東及線上營養諮詢，關注睡眠、腸胃與皮膚健康。探索專業團隊、心理健康自我檢視、營養專欄及常見問題，從日常習慣找回生活平衡。
-- [營養諮詢服務｜睡眠、腸胃、皮膚及體重管理](https://mingmprod-arch.github.io/enas-wellness-demo/services/): 探索 éNAS 睡眠、腸胃及皮膚營養支援服務，了解首次諮詢、個人化建議、跟進流程及收費查詢。香港尖東中心與線上諮詢。
-- [睡眠與日常節奏](https://mingmprod-arch.github.io/enas-wellness-demo/services/sleep/): 從飲食、咖啡因到作息，一起看清影響休息的日常習慣，制定適合你生活的營養管理方向。
-- [腸胃與消化健康](https://mingmprod-arch.github.io/enas-wellness-demo/services/gut/): 經常腹脹、排便不規律，或對食物愈來愈沒有把握？從有系統的飲食記錄開始，找回較自在的用餐節奏。
-- [皮膚與均衡營養](https://mingmprod-arch.github.io/enas-wellness-demo/services/skin/): 皮膚反覆痕癢，未必是你吃錯了甚麼。以均衡飲食及個人需要為起點，減少盲目戒口的負擔。
-- [營養師專欄・網誌及最新分享](https://mingmprod-arch.github.io/enas-wellness-demo/journal/): 閱讀 éNAS 營養健康專欄，了解睡眠習慣、腸胃飲食與皮膚營養。文章附資料來源，連結相關服務、媒體訪問及健康講座。
-- [想睡得安穩，先看看咖啡因與晚間節奏](https://mingmprod-arch.github.io/enas-wellness-demo/journal/sleep-caffeine-evening-routine/): 明明已經很累，到了晚上卻仍然精神？先別急着找助眠食物。把飲品、晚餐和作息放在一起看，往往更容易找到可以着手的小改變。
-- [經常肚脹？戒口之前，先做好飲食紀錄](https://mingmprod-arch.github.io/enas-wellness-demo/journal/gut-diary-before-restriction/): 吃完不舒服，很容易開始把食物一樣一樣刪掉。可是，食物選擇愈少，未必愈接近答案。有系統地記錄，能讓下一次諮詢更有方向。
-- [濕疹與飲食：比起盲目戒口，更需要清楚評估](https://mingmprod-arch.github.io/enas-wellness-demo/journal/eczema-balanced-diet/): 皮膚反覆發作，難免想知道是否吃錯了甚麼。先把濕疹、食物過敏和營養需要分清楚，能減少不必要的限制，也讓求助更有方向。
-- [心理健康自我檢視｜睡眠、心情與壓力](https://mingmprod-arch.github.io/enas-wellness-demo/self-check/): 用6條原創問題整理近兩星期的睡眠、心情與壓力。免費心理健康自我檢視，不儲存答案，非臨床量表，不能作診斷或疾病嚴重程度評估。
-- [關於 éNAS｜專業營養團隊與中心理念](https://mingmprod-arch.github.io/enas-wellness-demo/about/): 認識 éNAS Wellness 香港尖東營養中心、中心理念，以及 Joann Lau、Shirley Li、Gisele Lai 的專業背景。個人化營養管理，關顧身心與生活。
-- [媒體報道、專訪與專業分享](https://mingmprod-arch.github.io/enas-wellness-demo/media/): 閱讀 éNAS 營養學家 Joann Lau 的媒體專訪、親子飲食分享、協會專欄及健康影片，附原文日期與來源連結。
-- [過往健康講座與企業社區合作](https://mingmprod-arch.github.io/enas-wellness-demo/talks/): 查看 éNAS 過往睡眠與營養講座資料、產後飲食健康對話及講座主題，並查詢企業、學校及社區合作安排。
-- [營養諮詢常見問題 FAQ｜預約與服務](https://mingmprod-arch.github.io/enas-wellness-demo/faq/): 查看 éNAS 常見問題，包括首次營養諮詢準備、睡眠與飲食、腸胃及皮膚營養，以及心理健康自我檢視用途與限制。
-- [聯絡與預約｜香港尖東營養中心](https://mingmprod-arch.github.io/enas-wellness-demo/contact/): WhatsApp 或致電 +852 6768 5519 預約 éNAS 營養諮詢。中心位於尖東麼地道63號好時中心12樓08室，提供中心及線上安排。
-- [合作化驗所與科學化檢測](https://mingmprod-arch.github.io/enas-wellness-demo/laboratories/): 認識 éNAS 原站列示的 BioMed、Mosaic Diagnostics 及 US BioTek，查閱化驗所背景、官方資歷及檢測前需要了解的安排。
-- [客戶實證與睡眠、腸胃、皮膚及代謝分享](https://mingmprod-arch.github.io/enas-wellness-demo/client-stories/): 觀看 éNAS 原站公開的十一段客戶經驗影片，包括睡眠、腸胃、皮膚及體重代謝分享。個人經驗因人而異，並非普遍結果或療效保證。
-- [原站健康文章總覽｜141 篇分類索引](https://mingmprod-arch.github.io/enas-wellness-demo/journal/archive/): 按分類及關鍵字探索原站健康文章，包括睡眠、腸胃、皮膚、體重管理、健康檢測及日常飲食。保留所有原文入口，並提供文章整理。
-- [健康資訊｜原站文章分類](https://mingmprod-arch.github.io/enas-wellness-demo/journal/topics/health-information/): 原站「健康資訊」分類，共 107 篇文章。 瀏覽相關閱讀及原文連結，了解與此主題相關的營養資訊。
-- [功能性纖維｜原站文章分類](https://mingmprod-arch.github.io/enas-wellness-demo/journal/topics/functional-fibre/): 原站「功能性纖維」分類，共 0 篇文章。 瀏覽相關閱讀及原文連結，了解與此主題相關的營養資訊。
-- [健康檢測資訊｜原站文章分類](https://mingmprod-arch.github.io/enas-wellness-demo/journal/topics/health-tests/): 原站「健康檢測資訊」分類，共 2 篇文章。 瀏覽相關閱讀及原文連結，了解與此主題相關的營養資訊。
-- [腸胃健康｜原站文章分類](https://mingmprod-arch.github.io/enas-wellness-demo/journal/topics/gut-health/): 原站「腸胃健康」分類，共 4 篇文章。 瀏覽相關閱讀及原文連結，了解與此主題相關的營養資訊。
-- [睡眠與情緒｜原站文章分類](https://mingmprod-arch.github.io/enas-wellness-demo/journal/topics/sleep-and-mood/): 原站「睡眠與情緒」分類，共 13 篇文章。 瀏覽相關閱讀及原文連結，了解與此主題相關的營養資訊。
-- [飲食與生活｜原站文章分類](https://mingmprod-arch.github.io/enas-wellness-demo/journal/topics/food-and-life/): 原站「飲食與生活」分類，共 7 篇文章。 瀏覽相關閱讀及原文連結，了解與此主題相關的營養資訊。
-- [體重管理與代謝｜原站文章分類](https://mingmprod-arch.github.io/enas-wellness-demo/journal/topics/weight-management/): 原站「體重管理與代謝」分類，共 4 篇文章。 瀏覽相關閱讀及原文連結，了解與此主題相關的營養資訊。
-- [皮膚與濕疹｜原站文章分類](https://mingmprod-arch.github.io/enas-wellness-demo/journal/topics/skin-and-nutrition/): 原站「皮膚與濕疹」分類，共 4 篇文章。 瀏覽相關閱讀及原文連結，了解與此主題相關的營養資訊。
-- [日常食油與烹調選擇](https://mingmprod-arch.github.io/enas-wellness-demo/journal/archive/6d8f96b171cf/): 日常食油與烹調選擇 — éNAS 原站飲食與生活文章，完整資料請見原文。
-- [日常調味方法](https://mingmprod-arch.github.io/enas-wellness-demo/journal/archive/ae04af2a28f2/): 日常調味方法 — éNAS 原站飲食與生活文章，完整資料請見原文。
-- [認識內臟脂肪](https://mingmprod-arch.github.io/enas-wellness-demo/journal/archive/80318240a3c4/): 認識內臟脂肪 — éNAS 原站體重管理與代謝文章，完整資料請見原文。
-- [飲水與浮腫的常見疑問](https://mingmprod-arch.github.io/enas-wellness-demo/journal/archive/dfeb6b11199a/): 飲水與浮腫的常見疑問 — éNAS 原站飲食與生活文章，完整資料請見原文。
-- [成分專利與生產認證資料](https://mingmprod-arch.github.io/enas-wellness-demo/journal/archive/5383b5a285cd/): 成分專利與生產認證資料 — éNAS 原站健康資訊文章，完整資料請見原文。
-- [感染新冠後的飲食支援](https://mingmprod-arch.github.io/enas-wellness-demo/journal/archive/311b1c592592/): 感染新冠後的飲食支援 — éNAS 原站飲食與生活文章，完整資料請見原文。
-- [感染新冠後的情緒照顧](https://mingmprod-arch.github.io/enas-wellness-demo/journal/archive/24f2ee6bf32d/): 感染新冠後的情緒照顧 — éNAS 原站飲食與生活文章，完整資料請見原文。
-- [備孕、孕期與產後營養](https://mingmprod-arch.github.io/enas-wellness-demo/journal/archive/7ff77bd983c3/): 備孕、孕期與產後營養 — éNAS 原站飲食與生活文章，完整資料請見原文。
-- [鎂補充品與睡眠問題](https://mingmprod-arch.github.io/enas-wellness-demo/journal/archive/107a59b73194/): 鎂補充品與睡眠問題 — éNAS 原站睡眠與情緒文章，完整資料請見原文。
-- [脂肪肝相關檢查資訊](https://mingmprod-arch.github.io/enas-wellness-demo/journal/archive/07d758df9dd1/): 脂肪肝相關檢查資訊 — éNAS 原站體重管理與代謝文章，完整資料請見原文。
-- [血壓與血管檢查資訊](https://mingmprod-arch.github.io/enas-wellness-demo/journal/archive/64adbd36402e/): 血壓與血管檢查資訊 — éNAS 原站體重管理與代謝文章，完整資料請見原文。
-- [皮膚困擾與食物選擇](https://mingmprod-arch.github.io/enas-wellness-demo/journal/archive/703bba8dfca1/): 皮膚困擾與食物選擇 — éNAS 原站皮膚與濕疹文章，完整資料請見原文。
-- [便秘與營養諮詢](https://mingmprod-arch.github.io/enas-wellness-demo/journal/archive/3d806eafa975/): 便秘與營養諮詢 — éNAS 原站腸胃健康文章，完整資料請見原文。
-- [皮膚問題相關檢測資訊](https://mingmprod-arch.github.io/enas-wellness-demo/journal/archive/71e8ccdfcd26/): 皮膚問題相關檢測資訊 — éNAS 原站皮膚與濕疹文章，完整資料請見原文。
-- [益生菌產品選擇與諮詢](https://mingmprod-arch.github.io/enas-wellness-demo/journal/archive/9462296f137f/): 益生菌產品選擇與諮詢 — éNAS 原站腸胃健康文章，完整資料請見原文。
-- [睡眠營養服務與跟進](https://mingmprod-arch.github.io/enas-wellness-demo/journal/archive/8a019549ce56/): 睡眠營養服務與跟進 — éNAS 原站睡眠與情緒文章，完整資料請見原文。
-- [睡眠相關化驗項目](https://mingmprod-arch.github.io/enas-wellness-demo/journal/archive/b724f800f8ea/): 睡眠相關化驗項目 — éNAS 原站睡眠與情緒文章，完整資料請見原文。
-- [腸易激個人經驗與營養支援](https://mingmprod-arch.github.io/enas-wellness-demo/journal/archive/e10ebf846670/): 腸易激個人經驗與營養支援 — éNAS 原站腸胃健康文章，完整資料請見原文。
-- [濕疹個人經驗與營養支援](https://mingmprod-arch.github.io/enas-wellness-demo/journal/archive/37d43c128a3f/): 濕疹個人經驗與營養支援 — éNAS 原站皮膚與濕疹文章，完整資料請見原文。
-- [社會事件後的情緒支援](https://mingmprod-arch.github.io/enas-wellness-demo/journal/archive/e9fec8e86210/): 社會事件後的情緒支援 — éNAS 原站睡眠與情緒文章，完整資料請見原文。
-- [睡眠與營養講座公告](https://mingmprod-arch.github.io/enas-wellness-demo/journal/archive/499e842fb544/): 睡眠與營養講座公告 — éNAS 原站睡眠與情緒文章，完整資料請見原文。
-- [半夜醒來與睡前習慣](https://mingmprod-arch.github.io/enas-wellness-demo/journal/archive/7e98d0d90ccd/): 半夜醒來與睡前習慣 — éNAS 原站睡眠與情緒文章，完整資料請見原文。
-- [睡眠、飲食與消化健康](https://mingmprod-arch.github.io/enas-wellness-demo/journal/archive/c34df9f6404c/): 睡眠、飲食與消化健康 — éNAS 原站睡眠與情緒文章，完整資料請見原文。
-- [日常習慣與深層睡眠](https://mingmprod-arch.github.io/enas-wellness-demo/journal/archive/19db6550bc61/): 日常習慣與深層睡眠 — éNAS 原站睡眠與情緒文章，完整資料請見原文。
-- [晚間燈光、手機與睡眠](https://mingmprod-arch.github.io/enas-wellness-demo/journal/archive/025637c9c518/): 晚間燈光、手機與睡眠 — éNAS 原站睡眠與情緒文章，完整資料請見原文。
-- [日常餐桌與睡眠習慣](https://mingmprod-arch.github.io/enas-wellness-demo/journal/archive/44ef53f499d2/): 日常餐桌與睡眠習慣 — éNAS 原站睡眠與情緒文章，完整資料請見原文。
-- [面對新聞的情緒與休息](https://mingmprod-arch.github.io/enas-wellness-demo/journal/archive/8f726630d3a0/): 面對新聞的情緒與休息 — éNAS 原站睡眠與情緒文章，完整資料請見原文。
-- [長者夏日飲水與飲食](https://mingmprod-arch.github.io/enas-wellness-demo/journal/archive/640cd072733b/): 長者夏日飲水與飲食 — éNAS 原站睡眠與情緒文章，完整資料請見原文。
-- [年長人士的睡前放鬆](https://mingmprod-arch.github.io/enas-wellness-demo/journal/archive/f296a451d4d7/): 年長人士的睡前放鬆 — éNAS 原站睡眠與情緒文章，完整資料請見原文。
-- [香港腸道檢查與諮詢資訊](https://mingmprod-arch.github.io/enas-wellness-demo/journal/archive/83ed4afd746b/): 香港腸道檢查與諮詢資訊 — éNAS 原站健康資訊文章，完整資料請見原文。
-- [分階段的睡眠營養跟進](https://mingmprod-arch.github.io/enas-wellness-demo/journal/archive/5ccc42d65b8b/): 分階段的睡眠營養跟進 — éNAS 原站健康資訊文章，完整資料請見原文。
-- [晚餐與睡前飲食安排](https://mingmprod-arch.github.io/enas-wellness-demo/journal/archive/ab326051e5a9/): 晚餐與睡前飲食安排 — éNAS 原站健康資訊文章，完整資料請見原文。
-- [營養諮詢的服務組成與安排](https://mingmprod-arch.github.io/enas-wellness-demo/journal/archive/73a6dc8a1935/): 營養諮詢的服務組成與安排 — éNAS 原站健康資訊文章，完整資料請見原文。
-- [營養與心理照顧的不同角色](https://mingmprod-arch.github.io/enas-wellness-demo/journal/archive/cfeb664d5a2c/): 營養與心理照顧的不同角色 — éNAS 原站健康資訊文章，完整資料請見原文。
-- [認識鎂的食物與補充品](https://mingmprod-arch.github.io/enas-wellness-demo/journal/archive/16f8f6ba1b6c/): 認識鎂的食物與補充品 — éNAS 原站健康資訊文章，完整資料請見原文。
-- [食物檢測與飲食限制的考慮](https://mingmprod-arch.github.io/enas-wellness-demo/journal/archive/fed81d2b6b95/): 食物檢測與飲食限制的考慮 — éNAS 原站健康資訊文章，完整資料請見原文。
-- [壓力、情緒與日常飲食](https://mingmprod-arch.github.io/enas-wellness-demo/journal/archive/549aafcee7fb/): 壓力、情緒與日常飲食 — éNAS 原站健康資訊文章，完整資料請見原文。
-- [天然助眠成分的使用考慮](https://mingmprod-arch.github.io/enas-wellness-demo/journal/archive/9d203abc4b50/): 天然助眠成分的使用考慮 — éNAS 原站健康資訊文章，完整資料請見原文。
-- [壓力與營養補充品資訊](https://mingmprod-arch.github.io/enas-wellness-demo/journal/archive/4ea61f30b682/): 壓力與營養補充品資訊 — éNAS 原站健康資訊文章，完整資料請見原文。
-- [第一次營養諮詢的準備](https://mingmprod-arch.github.io/enas-wellness-demo/journal/archive/4d7b73ec8c78/): 第一次營養諮詢的準備 — éNAS 原站健康資訊文章，完整資料請見原文。
-- [營養產品目錄](https://mingmprod-arch.github.io/enas-wellness-demo/products/): 瀏覽原站 Life Complete、Immune C、Clinical Omega 3、Power B Plus、Clear Up Plus 及 Sleeping Beauty 六款營養補充品，了解資料及查詢方式。
-- [Life Complete 醫學級益生菌](https://mingmprod-arch.github.io/enas-wellness-demo/products/life-complete/): 原站的益生菌及菊苣根益生元膠囊配方。 查看原站產品圖片、成分及食用資料查詢方式。
-- [Immune C 醫學級維生素 C](https://mingmprod-arch.github.io/enas-wellness-demo/products/immune-c/): 原站的維生素C複合配方，並列有生物類黃酮及植物萃取成分。 查看原站產品圖片、成分及食用資料查詢方式。
-- [Clinical Omega 3 醫學級奧米加 3](https://mingmprod-arch.github.io/enas-wellness-demo/products/clinical-omega-3/): 原站的魚油膠囊產品，列明含EPA及DHA。 查看原站產品圖片、成分及食用資料查詢方式。
-- [Power B Plus 醫學級維生素 B 強效版](https://mingmprod-arch.github.io/enas-wellness-demo/products/power-b/): 原站的複合維生素B產品；新版文字與照片標籤可能有版本差異。 查看原站產品圖片、成分及食用資料查詢方式。
-- [Clear Up Plus 醫學級清肝素 強效版](https://mingmprod-arch.github.io/enas-wellness-demo/products/clear-up/): 原站的Clear Up Plus營養補充品；成分資料須先核對現行版本。 查看原站產品圖片、成分及食用資料查詢方式。
-- [Sleeping Beauty 醫學級睡「鎂」人](https://mingmprod-arch.github.io/enas-wellness-demo/products/sleeping-beauty/): 原站的鎂補充品，提供瓶身及原文資料供查詢。 查看原站產品圖片、成分及食用資料查詢方式。
-- [《信報》人物專訪：Joann Lau 的營養與創業之路](https://mingmprod-arch.github.io/enas-wellness-demo/media/hkej-joann-profile/): 《信報》副刊「城市定格」專訪 Joann Lau，分享她的營養學習、創業歷程及生活觀。此處保留中心提供的完整原刊版面。
-- [sheSISTERS 專題：Joann Lau 的營養事業](https://mingmprod-arch.github.io/enas-wellness-demo/media/she-joann-feature/): 中心提供的 sheSISTERS 專題圖片，展示 Joann Lau 的營養諮詢場景及創業方向。圖片沒有註明日期，原文連結仍待核實。
-- [《親子王》CEO媽媽：Joann Lau 的創業與育兒分享](https://mingmprod-arch.github.io/enas-wellness-demo/media/smartparents-joann-family/): 《親子王》第755期「CEO媽媽」專訪，分享 Joann Lau 如何兼顧創業、家庭與育兒。附件包括該期封面及第014至016頁，同一訪問亦可在星島頭條官方網站閱讀。
-- [體重管理與日常營養](https://mingmprod-arch.github.io/enas-wellness-demo/services/weight/): 從飲食、活動與生活節奏出發，與營養師討論切合自己的體重管理方向。
-- [退款與取消安排](https://mingmprod-arch.github.io/enas-wellness-demo/refunds/): 付款前先向中心確認適用的退款、取消及產品退換條款。原 Shopify 商店政策保留原文連結。
-- [私隱政策](https://mingmprod-arch.github.io/enas-wellness-demo/privacy/): 了解 éNAS 設計預覽的私隱安排，包括自我檢視答案、第三方影片及資料查詢方式。答案不會儲存或傳送至中心。
-- [使用條款](https://mingmprod-arch.github.io/enas-wellness-demo/terms/): 查閱 éNAS 設計預覽的使用條款、健康教育內容範圍、自我檢視限制、外部連結及服務預約安排。
-- [網站地圖](https://mingmprod-arch.github.io/enas-wellness-demo/sitemap/): 探索 éNAS 所有服務、網誌、自我檢視及聯絡頁面。
-- [Personalised nutrition & wellbeing in Hong Kong](https://mingmprod-arch.github.io/enas-wellness-demo/en/): Thoughtful nutrition support in Hong Kong for sleep, gut and skin health. Meet the éNAS team, explore the journal and reflect on your wellbeing.
-- [Nutrition services for sleep, gut, skin & weight](https://mingmprod-arch.github.io/enas-wellness-demo/en/services/): Explore éNAS nutrition services, the consultation process and fee enquiries. Personalised support in Tsim Sha Tsui East and online.
-- [Sleep & Everyday Rhythm](https://mingmprod-arch.github.io/enas-wellness-demo/en/services/sleep/): Look at the everyday habits that may affect your rest—from food and caffeine to your daily routine—and explore nutrition changes that fit your life.
-- [Gut & Digestive Wellbeing](https://mingmprod-arch.github.io/enas-wellness-demo/en/services/gut/): Frequent bloating, irregular bowel habits or growing uncertainty about food? Start with a clear food record and explore a more comfortable eating routine.
-- [Skin & Balanced Nutrition](https://mingmprod-arch.github.io/enas-wellness-demo/en/services/skin/): Recurring itchy skin does not necessarily mean you ate the wrong thing. Begin with balanced nutrition and your individual needs, and reduce the burden of unnecessary food restrictions.
-- [Nutrition journal & latest stories](https://mingmprod-arch.github.io/enas-wellness-demo/en/journal/): Explore the éNAS nutrition journal, with practical reading on sleep, gut health and skin nutrition, plus media interviews and health talks.
-- [A calmer night starts with caffeine and your evening routine](https://mingmprod-arch.github.io/enas-wellness-demo/en/journal/sleep-caffeine-evening-routine/): Feeling exhausted yet wide awake at bedtime? Before looking for a sleep-promoting food, consider your drinks, dinner and daily routine together. This can help identify a manageable starting point.
-- [Frequently bloated? Keep a food record before cutting foods out](https://mingmprod-arch.github.io/enas-wellness-demo/en/journal/gut-diary-before-restriction/): Discomfort after eating can make it tempting to remove one food after another. A shorter food list does not necessarily bring you closer to an answer. A structured record can make your next consultation more useful.
-- [Eczema and food: start with assessment before restriction](https://mingmprod-arch.github.io/enas-wellness-demo/en/journal/eczema-balanced-diet/): When skin keeps flaring, it is understandable to wonder whether food is involved. Understanding eczema, food allergy and nutritional needs can reduce unnecessary restrictions and help you seek the right support.
-- [Wellbeing self-check for mood, stress & sleep](https://mingmprod-arch.github.io/enas-wellness-demo/en/self-check/): Reflect on your mood, stress and sleep with six original questions. Answers are not stored. This is a non-validated reflection, not a clinical assessment.
-- [About éNAS & our nutrition team](https://mingmprod-arch.github.io/enas-wellness-demo/en/about/): Meet éNAS Wellness and the team: Joann Lau, Shirley Li and Gisele Lai. Personalised nutrition management in Tsim Sha Tsui East, Hong Kong.
-- [Media coverage, interviews & contributions](https://mingmprod-arch.github.io/enas-wellness-demo/en/media/): Explore Joann Lau’s media interviews, nutrition contributions and health conversations, with original dates and source links.
-- [Past health talks & community collaborations](https://mingmprod-arch.github.io/enas-wellness-demo/en/talks/): Explore past sleep and nutrition talk details, postnatal health conversations and opportunities for workplace, school or community talks.
-- [Nutrition consultation FAQs & booking questions](https://mingmprod-arch.github.io/enas-wellness-demo/en/faq/): Answers to common questions about éNAS consultations, sleep, gut and skin nutrition, and the scope of our wellbeing reflection.
-- [Contact & book｜Tsim Sha Tsui East](https://mingmprod-arch.github.io/enas-wellness-demo/en/contact/): Contact éNAS Wellness on +852 6768 5519. Visit Unit 1208, Houston Centre, 63 Mody Road, Tsim Sha Tsui East, by appointment.
-- [Partner laboratories & testing information](https://mingmprod-arch.github.io/enas-wellness-demo/en/laboratories/): Explore BioMed, Mosaic Diagnostics and US BioTek, with official laboratory backgrounds, credentials and practical questions to ask before testing.
-- [Client stories: sleep, gut, skin & metabolism](https://mingmprod-arch.github.io/enas-wellness-demo/en/client-stories/): Watch eleven personal-experience videos published by éNAS about sleep, gut health, skin and metabolism. Individual accounts are not typical-result evidence or outcome guarantees.
-- [Original nutrition journal｜141 article index](https://mingmprod-arch.github.io/enas-wellness-demo/en/journal/archive/): Search the original éNAS journal across sleep, digestion, skin, weight management, health tests and everyday food, with source links and edited overviews.
-- [Health information｜Original journal category](https://mingmprod-arch.github.io/enas-wellness-demo/en/journal/topics/health-information/): 107 original articles in Health information. Browse related reading, article overviews and links to the original source.
-- [Functional fibre｜Original journal category](https://mingmprod-arch.github.io/enas-wellness-demo/en/journal/topics/functional-fibre/): 0 original articles in Functional fibre. Browse related reading, article overviews and links to the original source.
-- [Health testing｜Original journal category](https://mingmprod-arch.github.io/enas-wellness-demo/en/journal/topics/health-tests/): 2 original articles in Health testing. Browse related reading, article overviews and links to the original source.
-- [Gut health｜Original journal category](https://mingmprod-arch.github.io/enas-wellness-demo/en/journal/topics/gut-health/): 4 original articles in Gut health. Browse related reading, article overviews and links to the original source.
-- [Sleep and mood｜Original journal category](https://mingmprod-arch.github.io/enas-wellness-demo/en/journal/topics/sleep-and-mood/): 13 original articles in Sleep and mood. Browse related reading, article overviews and links to the original source.
-- [Food and everyday wellbeing｜Original journal category](https://mingmprod-arch.github.io/enas-wellness-demo/en/journal/topics/food-and-life/): 7 original articles in Food and everyday wellbeing. Browse related reading, article overviews and links to the original source.
-- [Weight and metabolic health｜Original journal category](https://mingmprod-arch.github.io/enas-wellness-demo/en/journal/topics/weight-management/): 4 original articles in Weight and metabolic health. Browse related reading, article overviews and links to the original source.
-- [Skin and eczema｜Original journal category](https://mingmprod-arch.github.io/enas-wellness-demo/en/journal/topics/skin-and-nutrition/): 4 original articles in Skin and eczema. Browse related reading, article overviews and links to the original source.
-- [Everyday cooking oils](https://mingmprod-arch.github.io/enas-wellness-demo/en/journal/archive/6d8f96b171cf/): Everyday cooking oils — An original éNAS food and everyday wellbeing article. Read the linked original for the source content.
-- [Everyday seasoning choices](https://mingmprod-arch.github.io/enas-wellness-demo/en/journal/archive/ae04af2a28f2/): Everyday seasoning choices — An original éNAS food and everyday wellbeing article. Read the linked original for the source content.
-- [Understanding visceral fat](https://mingmprod-arch.github.io/enas-wellness-demo/en/journal/archive/80318240a3c4/): Understanding visceral fat — An original éNAS weight and metabolic health article. Read the linked original for the source content.
-- [Water intake and swelling](https://mingmprod-arch.github.io/enas-wellness-demo/en/journal/archive/dfeb6b11199a/): Water intake and swelling — An original éNAS food and everyday wellbeing article. Read the linked original for the source content.
-- [Ingredient patents and manufacturing credentials](https://mingmprod-arch.github.io/enas-wellness-demo/en/journal/archive/5383b5a285cd/): Ingredient patents and manufacturing credentials — An original éNAS health information article. Read the linked original for the source content.
-- [Nutrition after COVID-19](https://mingmprod-arch.github.io/enas-wellness-demo/en/journal/archive/311b1c592592/): Nutrition after COVID-19 — An original éNAS food and everyday wellbeing article. Read the linked original for the source content.
-- [Emotional wellbeing after COVID-19](https://mingmprod-arch.github.io/enas-wellness-demo/en/journal/archive/24f2ee6bf32d/): Emotional wellbeing after COVID-19 — An original éNAS food and everyday wellbeing article. Read the linked original for the source content.
-- [Nutrition before and after childbirth](https://mingmprod-arch.github.io/enas-wellness-demo/en/journal/archive/7ff77bd983c3/): Nutrition before and after childbirth — An original éNAS food and everyday wellbeing article. Read the linked original for the source content.
-- [Magnesium supplements and sleep](https://mingmprod-arch.github.io/enas-wellness-demo/en/journal/archive/107a59b73194/): Magnesium supplements and sleep — An original éNAS sleep and mood article. Read the linked original for the source content.
-- [Testing information for fatty liver](https://mingmprod-arch.github.io/enas-wellness-demo/en/journal/archive/07d758df9dd1/): Testing information for fatty liver — An original éNAS weight and metabolic health article. Read the linked original for the source content.
-- [Blood pressure and vascular assessment](https://mingmprod-arch.github.io/enas-wellness-demo/en/journal/archive/64adbd36402e/): Blood pressure and vascular assessment — An original éNAS weight and metabolic health article. Read the linked original for the source content.
-- [Skin concerns and food choices](https://mingmprod-arch.github.io/enas-wellness-demo/en/journal/archive/703bba8dfca1/): Skin concerns and food choices — An original éNAS skin and eczema article. Read the linked original for the source content.
-- [Constipation and nutrition consultation](https://mingmprod-arch.github.io/enas-wellness-demo/en/journal/archive/3d806eafa975/): Constipation and nutrition consultation — An original éNAS gut health article. Read the linked original for the source content.
-- [Testing information for skin concerns](https://mingmprod-arch.github.io/enas-wellness-demo/en/journal/archive/71e8ccdfcd26/): Testing information for skin concerns — An original éNAS skin and eczema article. Read the linked original for the source content.
-- [Choosing probiotics and seeking advice](https://mingmprod-arch.github.io/enas-wellness-demo/en/journal/archive/9462296f137f/): Choosing probiotics and seeking advice — An original éNAS gut health article. Read the linked original for the source content.
-- [Sleep nutrition services and follow-up](https://mingmprod-arch.github.io/enas-wellness-demo/en/journal/archive/8a019549ce56/): Sleep nutrition services and follow-up — An original éNAS sleep and mood article. Read the linked original for the source content.
-- [Sleep-related laboratory testing](https://mingmprod-arch.github.io/enas-wellness-demo/en/journal/archive/b724f800f8ea/): Sleep-related laboratory testing — An original éNAS sleep and mood article. Read the linked original for the source content.
-- [IBS experiences and nutrition support](https://mingmprod-arch.github.io/enas-wellness-demo/en/journal/archive/e10ebf846670/): IBS experiences and nutrition support — An original éNAS gut health article. Read the linked original for the source content.
-- [Eczema experiences and nutrition support](https://mingmprod-arch.github.io/enas-wellness-demo/en/journal/archive/37d43c128a3f/): Eczema experiences and nutrition support — An original éNAS skin and eczema article. Read the linked original for the source content.
-- [Emotional support after distressing events](https://mingmprod-arch.github.io/enas-wellness-demo/en/journal/archive/e9fec8e86210/): Emotional support after distressing events — An original éNAS sleep and mood article. Read the linked original for the source content.
-- [Sleep and nutrition webinar announcement](https://mingmprod-arch.github.io/enas-wellness-demo/en/journal/archive/499e842fb544/): Sleep and nutrition webinar announcement — An original éNAS sleep and mood article. Read the linked original for the source content.
-- [Night waking and evening habits](https://mingmprod-arch.github.io/enas-wellness-demo/en/journal/archive/7e98d0d90ccd/): Night waking and evening habits — An original éNAS sleep and mood article. Read the linked original for the source content.
-- [Sleep, food and digestive wellbeing](https://mingmprod-arch.github.io/enas-wellness-demo/en/journal/archive/c34df9f6404c/): Sleep, food and digestive wellbeing — An original éNAS sleep and mood article. Read the linked original for the source content.
-- [Everyday habits and deep sleep](https://mingmprod-arch.github.io/enas-wellness-demo/en/journal/archive/19db6550bc61/): Everyday habits and deep sleep — An original éNAS sleep and mood article. Read the linked original for the source content.
-- [Evening lighting, phones and sleep](https://mingmprod-arch.github.io/enas-wellness-demo/en/journal/archive/025637c9c518/): Evening lighting, phones and sleep — An original éNAS sleep and mood article. Read the linked original for the source content.
-- [Everyday meals and sleep habits](https://mingmprod-arch.github.io/enas-wellness-demo/en/journal/archive/44ef53f499d2/): Everyday meals and sleep habits — An original éNAS sleep and mood article. Read the linked original for the source content.
-- [Worrying news, feelings and rest](https://mingmprod-arch.github.io/enas-wellness-demo/en/journal/archive/8f726630d3a0/): Worrying news, feelings and rest — An original éNAS sleep and mood article. Read the linked original for the source content.
-- [Summer drinks and meals for older adults](https://mingmprod-arch.github.io/enas-wellness-demo/en/journal/archive/640cd072733b/): Summer drinks and meals for older adults — An original éNAS sleep and mood article. Read the linked original for the source content.
-- [Winding down in later life](https://mingmprod-arch.github.io/enas-wellness-demo/en/journal/archive/f296a451d4d7/): Winding down in later life — An original éNAS sleep and mood article. Read the linked original for the source content.
-- [Gut testing and consultation in Hong Kong](https://mingmprod-arch.github.io/enas-wellness-demo/en/journal/archive/83ed4afd746b/): Gut testing and consultation in Hong Kong — An original éNAS health information article. Read the linked original for the source content.
-- [Staged sleep-nutrition follow-up](https://mingmprod-arch.github.io/enas-wellness-demo/en/journal/archive/5ccc42d65b8b/): Staged sleep-nutrition follow-up — An original éNAS health information article. Read the linked original for the source content.
-- [Dinner and bedtime food choices](https://mingmprod-arch.github.io/enas-wellness-demo/en/journal/archive/ab326051e5a9/): Dinner and bedtime food choices — An original éNAS health information article. Read the linked original for the source content.
-- [Nutrition consultation arrangements](https://mingmprod-arch.github.io/enas-wellness-demo/en/journal/archive/73a6dc8a1935/): Nutrition consultation arrangements — An original éNAS health information article. Read the linked original for the source content.
-- [Nutrition and psychological care](https://mingmprod-arch.github.io/enas-wellness-demo/en/journal/archive/cfeb664d5a2c/): Nutrition and psychological care — An original éNAS health information article. Read the linked original for the source content.
-- [Magnesium in food and supplements](https://mingmprod-arch.github.io/enas-wellness-demo/en/journal/archive/16f8f6ba1b6c/): Magnesium in food and supplements — An original éNAS health information article. Read the linked original for the source content.
-- [Food testing and dietary restrictions](https://mingmprod-arch.github.io/enas-wellness-demo/en/journal/archive/fed81d2b6b95/): Food testing and dietary restrictions — An original éNAS health information article. Read the linked original for the source content.
-- [Stress, mood and everyday eating](https://mingmprod-arch.github.io/enas-wellness-demo/en/journal/archive/549aafcee7fb/): Stress, mood and everyday eating — An original éNAS health information article. Read the linked original for the source content.
-- [Considering natural sleep ingredients](https://mingmprod-arch.github.io/enas-wellness-demo/en/journal/archive/9d203abc4b50/): Considering natural sleep ingredients — An original éNAS health information article. Read the linked original for the source content.
-- [Stress and nutrition supplements](https://mingmprod-arch.github.io/enas-wellness-demo/en/journal/archive/4ea61f30b682/): Stress and nutrition supplements — An original éNAS health information article. Read the linked original for the source content.
-- [Preparing for a nutrition consultation](https://mingmprod-arch.github.io/enas-wellness-demo/en/journal/archive/4d7b73ec8c78/): Preparing for a nutrition consultation — An original éNAS health information article. Read the linked original for the source content.
-- [Supplement catalogue](https://mingmprod-arch.github.io/enas-wellness-demo/en/products/): Explore Life Complete, Immune C, Clinical Omega 3, Power B Plus, Clear Up Plus and Sleeping Beauty, with original product information and enquiry links.
-- [Life Complete probiotics](https://mingmprod-arch.github.io/enas-wellness-demo/en/products/life-complete/): The original store’s capsule formula containing probiotics and chicory-root inulin. Explore original product photographs, ingredient and usage enquiries.
-- [Immune C vitamin C](https://mingmprod-arch.github.io/enas-wellness-demo/en/products/immune-c/): The original store’s vitamin C formula, also listing bioflavonoids and plant extracts. Explore original product photographs, ingredient and usage enquiries.
-- [Clinical Omega 3 fish oil](https://mingmprod-arch.github.io/enas-wellness-demo/en/products/clinical-omega-3/): The original store’s fish-oil capsules, listing EPA and DHA. Explore original product photographs, ingredient and usage enquiries.
-- [Power B Plus vitamin B complex](https://mingmprod-arch.github.io/enas-wellness-demo/en/products/power-b/): The original store’s B-vitamin product; page text and bottle imagery may represent different versions. Explore original product photographs, ingredient and usage enquiries.
-- [Clear Up Plus supplement](https://mingmprod-arch.github.io/enas-wellness-demo/en/products/clear-up/): The original store’s Clear Up Plus supplement. Its current formulation needs confirmation. Explore original product photographs, ingredient and usage enquiries.
-- [Sleeping Beauty magnesium supplement](https://mingmprod-arch.github.io/enas-wellness-demo/en/products/sleeping-beauty/): The original store’s magnesium supplement, with bottle images and source information for enquiries. Explore original product photographs, ingredient and usage enquiries.
-- [HKEJ profile: Joann Lau’s path into nutrition and entrepreneurship](https://mingmprod-arch.github.io/enas-wellness-demo/en/media/hkej-joann-profile/): A Culture section profile of Joann Lau covering her nutrition studies, business journey and outlook on life. The supplied complete newspaper page is preserved.
-- [sheSISTERS feature: Joann Lau’s work in nutrition](https://mingmprod-arch.github.io/enas-wellness-demo/en/media/she-joann-feature/): A supplied sheSISTERS feature image showing Joann Lau in nutrition consultation settings. The image is undated and the original article link has not been verified.
-- [Smart Parents CEO Mum: Joann Lau on business and family](https://mingmprod-arch.github.io/enas-wellness-demo/en/media/smartparents-joann-family/): A CEO Mum profile in Smart Parents issue 755 on Joann Lau’s approach to entrepreneurship, family and parenting. The gallery includes the issue cover and pages 014–016, with a matching article on the publisher’s official website.
-- [Weight management & everyday nutrition](https://mingmprod-arch.github.io/enas-wellness-demo/en/services/weight/): Discuss food, activity and daily routines with a nutritionist to find a weight-management approach that fits your life.
-- [Refunds & cancellations](https://mingmprod-arch.github.io/enas-wellness-demo/en/refunds/): Confirm applicable refund, cancellation and product-return terms with the centre before payment. The original Shopify policy remains linked here.
-- [Privacy policy](https://mingmprod-arch.github.io/enas-wellness-demo/en/privacy/): How the éNAS design preview handles wellbeing answers, third-party videos and privacy requests. Self-check answers are not stored or submitted.
-- [Terms of use](https://mingmprod-arch.github.io/enas-wellness-demo/en/terms/): Terms for the éNAS design preview, covering educational content, self-check limits, external links and service booking arrangements.
-- [Sitemap](https://mingmprod-arch.github.io/enas-wellness-demo/en/sitemap/): Explore all éNAS services, stories, the wellbeing self-check and contact information.
+Status: Public design preview; not intended for search indexing.
 
-## Scope
-Educational nutrition content, not medical diagnosis or treatment. Original self-check is not clinically validated and cannot diagnose conditions. New articles are editorial drafts, not named clinical reviews. Contact: info@enaswellness.com / +852 6768 5519.
+## Centre facts
+- Name: éNAS Wellness
+- Location: Unit 1208, 12/F, Houston Centre, 63 Mody Road, Tsim Sha Tsui East, Kowloon, Hong Kong
+- Telephone: +852 6768 5519
+- Email: info@enaswellness.com
+- Appointments: Tsim Sha Tsui East and online; confirm availability with the centre.
+- Hours: Tuesday–Saturday 11:00–14:00 and 15:00–19:00; closed Sunday, Monday and public holidays.
+
+## Primary pages
+- [Hong Kong Nutrition Consultations](https://mingmprod-arch.github.io/enas-wellness-demo/en/)
+- [Nutrition Services & Consultation Process](https://mingmprod-arch.github.io/enas-wellness-demo/en/services/)
+- [Sleep Concerns & Nutrition Support](https://mingmprod-arch.github.io/enas-wellness-demo/en/services/sleep/)
+- [Gut Health & Nutrition Consultations](https://mingmprod-arch.github.io/enas-wellness-demo/en/services/gut/)
+- [Skin Concerns, Eczema & Nutrition Support](https://mingmprod-arch.github.io/enas-wellness-demo/en/services/skin/)
+- [Weight Management & Metabolic Nutrition](https://mingmprod-arch.github.io/enas-wellness-demo/en/services/weight/)
+- [Laboratory Backgrounds & Testing Information](https://mingmprod-arch.github.io/enas-wellness-demo/en/laboratories/)
+- [About éNAS | Team Background & Brand Story](https://mingmprod-arch.github.io/enas-wellness-demo/en/about/)
+- [Contact éNAS | Tsim Sha Tsui East Appointments](https://mingmprod-arch.github.io/enas-wellness-demo/en/contact/)
+- [Nutrition Consultation FAQs | Services & Booking](https://mingmprod-arch.github.io/enas-wellness-demo/en/faq/)
+- [Nutrition Supplement Catalogue & Product Enquiries](https://mingmprod-arch.github.io/enas-wellness-demo/en/products/)
+- [Nutrition Journal & Original Article Archive](https://mingmprod-arch.github.io/enas-wellness-demo/en/journal/)
+- [Media Features & Professional Contributions](https://mingmprod-arch.github.io/enas-wellness-demo/en/media/)
+- [Health Talks, Past Events & Collaboration Enquiries](https://mingmprod-arch.github.io/enas-wellness-demo/en/talks/)
+- [Client Stories | Sleep, Gut, Skin & Metabolism](https://mingmprod-arch.github.io/enas-wellness-demo/en/client-stories/)
+
+## Language versions
+- [繁體中文](https://mingmprod-arch.github.io/enas-wellness-demo/)
+- [English](https://mingmprod-arch.github.io/enas-wellness-demo/en/)
+
+## Content scope
+- Educational content is not individual diagnosis or treatment.
+- New articles and original-article overviews are editorial drafts without named clinical review.
+- The original self-check is not clinically validated and cannot diagnose mental-health conditions.
+- Client accounts and press coverage do not establish typical outcomes.
+- Supplement photographs and historical labels do not confirm the current formula or individual dosage.
+- [Sources and review status](https://mingmprod-arch.github.io/enas-wellness-demo/en/about/#content-editorial)
+- [Original journal source index](https://mingmprod-arch.github.io/enas-wellness-demo/en/journal/archive/)

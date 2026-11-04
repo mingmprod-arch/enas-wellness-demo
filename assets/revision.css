@@ -237,3 +237,24 @@ html[lang] .team-card ul{font-size:15px;line-height:1.9}
  .archive-entry-links .text-link{font-size:15px}
  .dropdown-panel{max-height:none}
 }
+
+/* Search clarity and readable source attribution. */
+.seo-breadcrumbs{white-space:normal;max-width:100%;line-height:1.75}
+.seo-breadcrumbs ol{list-style:none;display:flex;flex-wrap:wrap;gap:7px 12px;padding:0;margin:0;min-width:0}
+.seo-breadcrumbs li{display:flex;align-items:baseline;gap:12px;min-width:0;font-size:14px;overflow-wrap:anywhere}
+.seo-breadcrumbs li+li::before{content:'/';color:var(--muted)}
+.seo-breadcrumbs [aria-current]{color:var(--muted)}
+.seo-authorship{display:flex;flex-wrap:wrap;justify-content:center;gap:5px 16px;font-size:14px;line-height:1.8;color:var(--muted);margin:20px auto;max-width:760px}
+.seo-authorship>a{color:var(--action);text-decoration:underline;text-underline-offset:3px}
+.seo-answers>h2{font-size:32px;line-height:1.5;text-align:center;margin-bottom:28px}
+.seo-related>h2{font-size:30px;line-height:1.5}
+.seo-related ul{list-style:none;padding:0;margin-top:22px}
+.seo-related li{border-bottom:1px solid var(--line);font-size:17px;line-height:1.85}
+.seo-related a{display:block;padding:16px 0;color:var(--action)}
+.editorial-policy{border-top:1px solid var(--line);padding-top:55px}
+.editorial-policy h2{font-size:34px;line-height:1.5}
+@media(max-width:600px){
+ .seo-breadcrumbs li{font-size:13px;gap:8px}.seo-breadcrumbs ol{gap:5px 8px}
+ .seo-answers>h2,.seo-related>h2,.editorial-policy h2{font-size:27px}
+ .seo-authorship{font-size:14px;text-align:center}
+}
