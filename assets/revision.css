@@ -258,3 +258,29 @@ html[lang] .team-card ul{font-size:15px;line-height:1.9}
  .seo-answers>h2,.seo-related>h2,.editorial-policy h2{font-size:27px}
  .seo-authorship{font-size:14px;text-align:center}
 }
+
+.home-team-grid,.nutrition-options,.supplement-gallery,.gut-framework{display:grid;gap:18px;max-width:980px;margin:24px auto;padding:0}
+.home-team-grid{grid-template-columns:repeat(2,minmax(0,1fr));max-width:600px}
+.home-team-grid figure,.supplement-gallery figure{margin:0;border:1px solid var(--line);border-radius:18px;overflow:hidden;background:#fff;text-align:center}
+.home-team-grid img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;object-position:center 30%;display:block}
+.home-team-grid figcaption,.supplement-gallery figcaption{padding:12px}
+.supplement-gallery{grid-template-columns:repeat(6,minmax(0,1fr))}
+.supplement-gallery img{width:100%;height:auto;aspect-ratio:1;object-fit:contain;display:block}
+.nutrition-options{grid-template-columns:repeat(3,minmax(0,1fr));list-style:none}
+.gut-framework{grid-template-columns:repeat(5,minmax(0,1fr));list-style-position:inside}
+.nutrition-options li,.gut-framework li{padding:20px;border:1px solid var(--line);border-radius:18px;background:var(--sky)}
+.nutrition-options span{display:block;margin-top:8px}
+.gut-framework p{margin:8px 0 0}
+.test-card{scroll-margin-top:100px}
+@media(max-width:850px){.supplement-gallery,.gut-framework{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:600px){.nutrition-options,.gut-framework{grid-template-columns:1fr}.supplement-gallery{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.nutrition-map{margin:28px auto 0;padding:24px;background:var(--sky);border:1px solid var(--line);border-radius:20px;text-align:center}
+.nutrition-map ul{list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:0;padding:0}
+.nutrition-map li{margin:0;padding:10px;background:white;border-radius:10px}
+.nutrition-map .map-stem{border-left:2px solid var(--line);height:24px;margin:0 auto;width:0}
+.nutrition-map strong,.nutrition-map span{display:block}
+.supplement-directory li{margin-block:6px;overflow-wrap:anywhere}
+.supplement-groups details{border-bottom:1px solid var(--line)}
+.supplement-groups summary{cursor:pointer;padding:16px 0;font-weight:600}
+.supplement-groups summary small{font-weight:400}
+.supplement-groups ul{margin:0 0 18px;padding-inline-start:22px}
