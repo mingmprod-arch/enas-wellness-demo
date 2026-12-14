@@ -276,6 +276,11 @@ html[lang] .team-card ul{font-size:15px;line-height:1.9}
 .nutrition-options li,.gut-framework li{padding:20px;border:1px solid var(--line);border-radius:18px;background:var(--sky)}
 .nutrition-options span{display:block;margin-top:8px}
 .gut-framework p{margin:8px 0 0}
+.gut-framework li{position:relative}
+@media(min-width:851px){.gut-framework li:not(:last-child)::after{content:"→";position:absolute;inset-inline-end:-19px;top:15px;width:18px;text-align:center;color:#346678}}
+@media(max-width:850px){.gut-framework{max-width:560px}.gut-framework li{padding-block:14px}}
+.nutrition-map>p{margin:0 0 8px}
+.nutrition-map .nutrition-map-needs li{background:#dceef2;color:#183946}
 .test-card{scroll-margin-top:100px}
 @media(max-width:850px){.supplement-gallery,.gut-framework{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:600px){.nutrition-options,.gut-framework{grid-template-columns:1fr}.supplement-gallery{grid-template-columns:repeat(2,minmax(0,1fr))}}
