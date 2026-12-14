@@ -284,3 +284,12 @@ html[lang] .team-card ul{font-size:15px;line-height:1.9}
 .supplement-groups summary{cursor:pointer;padding:16px 0;font-weight:600}
 .supplement-groups summary small{font-weight:400}
 .supplement-groups ul{margin:0 0 18px;padding-inline-start:22px}
+
+.supplement-groups .supplement-pack-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(168px,1fr));gap:14px;list-style:none;padding:0}
+.supplement-pack{min-width:0;margin:0;padding:12px;border:1px solid var(--line);border-radius:14px;background:white}
+.supplement-pack figure{margin:0}
+.supplement-pack img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:contain}
+.supplement-pack figcaption{margin-top:10px;font-weight:600;line-height:1.45}
+.supplement-pack .text-link{display:inline-block;margin-top:6px;font-size:.875em}
+.supplement-pending{margin:18px 0 6px;color:var(--muted)}
+@media(max-width:480px){.supplement-groups .supplement-pack-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.supplement-pack{padding:9px}}
